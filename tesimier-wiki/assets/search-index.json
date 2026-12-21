@@ -1,5 +1,15 @@
 [
   {
+    "title": "世界地理",
+    "path": "pages/1-基础设定/3-基础地理设定/index.html",
+    "text": "凡世地理 · 中洲/法厄海姆(Phaeheim) · 婆娑洲/帕拉蒂乌斯(Palantius) · 琉璃洲/狄尔努维尼亚(Dionuvania) · 南荒洲/奥斯特伦提亚（Austrentia） · 静海"
+  },
+  {
+    "title": "超凡入门",
+    "path": "pages/1-基础设定/1-超凡之术/index.html",
+    "text": "扬升之途 · 司铎之路 · 征服之路 · 藏冬之路 · 奇迹之路 · 格物之路 · 灵知之路 · 天孽之路"
+  },
+  {
     "title": "厄琉息斯联合王国",
     "path": "pages/2-地理志/1-诸国/厄琉息斯联合王国/index.html",
     "text": "简述"
