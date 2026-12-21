@@ -1,3 +1,2 @@
 User-agent: *
 Disallow: /tesimier-wiki/
-Disallow: /tesimier-check/
